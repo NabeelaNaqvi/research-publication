@@ -1,6 +1,6 @@
-Research Publications — Nabeela Akhtar
+# 📚 Research Publications — Nabeela Akhtar
 
-**Researcher | Environmental Toxicology | Zoology | Public Health**
+**Researcher | Environmental Toxicology | Botany | Public Health**
 🏛️ Department of Botany, University of Sargodha, Pakistan
 
 ---
@@ -17,6 +17,7 @@ Research Publications — Nabeela Akhtar
 | **Keywords** | Heavy metals, carcinogenesis, oxidative stress, DNA damage |
 
 📎 [View Full Paper (PDF)](./My%20Review%20Paper.pdf)
+📋 [Download My CV](./My%20CV.docx)
 
 ---
 
